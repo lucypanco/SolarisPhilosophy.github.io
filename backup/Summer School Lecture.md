@@ -1,0 +1,2 @@
+Day 1
+the overview of particle physics, especially introducing three frontier——Energy, Cosmic, Intensity. Then the neutrino profile give an idea that neutrino mass has  three detection ways, e.g. cosmology, double beta decay if Majorana property and beta decay. The experiment including KATRIN and JUNO. At last the monopole, domain wall, and cosmic string structure.
